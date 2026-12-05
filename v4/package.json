@@ -56,6 +56,7 @@
     "vue-tsc": "~3.3.14"
   },
   "allowScripts": {
-    "@parcel/watcher": true
+    "@parcel/watcher": true,
+    "esbuild": true
   }
 }

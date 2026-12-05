@@ -25,7 +25,6 @@
     "xe-utils": "^4.3.0"
   },
   "allowScripts": {
-    "es5-ext": true,
-    "esbuild": true
+    "es5-ext": true
   }
 }
