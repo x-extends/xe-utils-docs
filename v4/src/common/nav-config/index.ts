@@ -1,5 +1,6 @@
-import { NavVO } from './nav'
-import { funcGroup } from './func-api'
+import { NavVO } from '@/common/nav'
+
+import { funcGroup } from '../func-api'
 
 export const navConfigList: NavVO[] = [
   {
